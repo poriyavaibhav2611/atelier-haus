@@ -1,0 +1,35 @@
+{
+  "name": "atelier-haus",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/poriyavaibhav2611/atelier-haus.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/poriyavaibhav2611/atelier-haus/issues"
+  },
+  "homepage": "https://github.com/poriyavaibhav2611/atelier-haus#readme",
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "framer-motion": "^15.0.2",
+    "lenis": "^1.3.30",
+    "lucide-react": "^1.90.0",
+    "next": "^16.5.1",
+    "postcss": "^8.5.35",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5"
+  }
+}
