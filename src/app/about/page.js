@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Reveal, ImageReveal } from "@/components/Reveal";
-import { INTRO_IMAGE, PHILOSOPHY_IMAGE } from "@/data/siteData";
+import { PHILOSOPHY_IMAGE } from "@/data/siteData";
 
 export const metadata = {
   title: "About",
@@ -28,7 +28,7 @@ export default function AboutPage() {
         <div className="lg:col-span-6">
           <ImageReveal className="aspect-[4/5] bg-[#EAE4D9]">
             <img
-              src={INTRO_IMAGE}
+              src="https://images.unsplash.com/photo-1615874694520-474822394e73?auto=format&fit=crop&w=1400&q=85"
               alt="Atelier Haus studio aesthetic"
               className="w-full h-full object-cover"
             />

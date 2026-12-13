@@ -1,11 +1,10 @@
 export const HERO_IMAGE =
   "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85";
 
-export const INTRO_IMAGE =
-  "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85";
+export const INTRO_IMAGE = "/images/studio-intro.jpg";
 
 export const PHILOSOPHY_IMAGE =
-  "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=85";
+  "https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=1400&q=85";
 
 export const PHILOSOPHY_PILLARS = [
   {
@@ -70,11 +69,11 @@ export const PROJECTS = [
     summary:
       "An understated coastal residence shaped by bleached cedar, honed limestone, and uninterrupted sightlines toward the Atlantic dunes.",
     coverImage:
-      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600566753151-384129cf4e3e?auto=format&fit=crop&w=1400&q=85",
     gallery: [
-      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600566753151-384129cf4e3e?auto=format&fit=crop&w=1400&q=85",
       "https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=1400&q=85",
-      "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1400&q=85",
     ],
     narrative:
       "Rather than leaning into literal coastal tropes, the interiors draw from the muted palette of winter dune grass and weathered driftwood.",
@@ -100,9 +99,9 @@ export const PROJECTS = [
     summary:
       "Restoring classical proportions in an Edwardian townhouse while introducing warm, contemporary minimalism and bespoke brass detailing.",
     coverImage:
-      "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=1400&q=85",
     gallery: [
-      "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600585154363-67eb9e2e2099?auto=format&fit=crop&w=1400&q=85",
       "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=1400&q=85",
       "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1400&q=85",
     ],
@@ -212,7 +211,7 @@ export const PROCESS_STEPS = [
     title: "Initial Consultation",
     subtitle: "Listening to how you live, gather, and rest.",
     image:
-      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1400&q=85",
     description:
       "An in-depth conversation to understand your residence, lifestyle, timeline, and aspirations.",
     overview:
@@ -224,13 +223,13 @@ export const PROCESS_STEPS = [
     ],
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=1200&q=85",
+        src: "https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1200&q=85",
         caption: "Spatial Walkthrough",
         sub: "Evaluating Daylight & Volume",
       },
       {
-        src: "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1200&q=85",
-        caption: "Lifestyle Alignment",
+        src: "https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?auto=format&fit=crop&w=1200&q=85",
+        caption: "Material Dialogue",
         sub: "Understanding Daily Rituals",
       },
     ],
@@ -241,7 +240,7 @@ export const PROCESS_STEPS = [
     title: "Discovery & Planning",
     subtitle: "Measuring light, volume, and circulation.",
     image:
-      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=85",
     description:
       "Site measurements, architectural assessment, and spatial studies that establish clear circulation.",
     overview:
@@ -253,12 +252,12 @@ export const PROCESS_STEPS = [
     ],
     gallery: [
       {
-        src: "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=1200&q=85",
+        src: "/images/circulation-flow.jpg",
         caption: "Circulation & Flow",
         sub: "Proportion & Sightlines",
       },
       {
-        src: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85",
+        src: "https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=1200&q=85",
         caption: "Architectural Envelope",
         sub: "Threshold & Zoning",
       },
@@ -270,7 +269,7 @@ export const PROCESS_STEPS = [
     title: "Concept Development",
     subtitle: "Translating feeling into form and tone.",
     image:
-      "https://images.unsplash.com/photo-1616137466211-f939a420be84?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=1400&q=85",
     description:
       "Translating your vision into tonal direction, architectural mood, and preliminary layouts.",
     overview:
@@ -280,6 +279,18 @@ export const PROCESS_STEPS = [
       "Preliminary material & textile pairings",
       "Key room spatial concepts",
     ],
+    gallery: [
+      {
+        src: "https://images.unsplash.com/photo-1616486701797-0f33f61038ec?auto=format&fit=crop&w=1200&q=85",
+        caption: "Tonal & Spatial Direction",
+        sub: "Mood & Composition",
+      },
+      {
+        src: "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=1200&q=85",
+        caption: "Curated Living Concept",
+        sub: "Light & Materiality",
+      },
+    ],
   },
   {
     step: "04",
@@ -287,7 +298,7 @@ export const PROCESS_STEPS = [
     title: "Design Development",
     subtitle: "Resolving every elevation, joint, and fixture.",
     image:
-      "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1615876234886-fd9a39fda97f?auto=format&fit=crop&w=1400&q=85",
     description:
       "Detailed elevations, custom millwork drawings, and lighting plans engineered for precision.",
     overview:
@@ -304,7 +315,7 @@ export const PROCESS_STEPS = [
     title: "Material Selection",
     subtitle: "Honest surfaces that age with grace.",
     image:
-      "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1616047006789-b7af5afb8c20?auto=format&fit=crop&w=1400&q=85",
     description:
       "Curating natural stone, timber, plaster, and textiles that age with grace.",
     overview:
@@ -333,7 +344,7 @@ export const PROCESS_STEPS = [
     title: "Execution & Coordination",
     subtitle: "Guiding craft from workshop to site.",
     image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1616046229478-9901c5536a45?auto=format&fit=crop&w=1400&q=85",
     description:
       "Collaborating closely with contractors and artisans through fabrication and site installation.",
     overview:
@@ -350,7 +361,7 @@ export const PROCESS_STEPS = [
     title: "Final Styling & Handover",
     subtitle: "Placing each object until the home feels complete.",
     image:
-      "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=1400&q=85",
+      "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=1400&q=85",
     description:
       "Placing furniture, art, and objects until the home feels quietly complete.",
     overview:
@@ -359,6 +370,18 @@ export const PROCESS_STEPS = [
       "White-glove furniture & art installation",
       "Drapery dressing & lighting calibration",
       "Care & maintenance guide for natural finishes",
+    ],
+    gallery: [
+      {
+        src: "https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=1200&q=85",
+        caption: "Curated Objects & Art",
+        sub: "Final Layering",
+      },
+      {
+        src: "https://images.unsplash.com/photo-1618221469555-7f3ad97540d6?auto=format&fit=crop&w=1200&q=85",
+        caption: "Warmth & Stillness",
+        sub: "Ready for Living",
+      },
     ],
   },
 ];
@@ -376,21 +399,21 @@ export const MATERIALS = [
     origin: "Wide-plank, natural oil",
     note: "Quarter-sawn timber selected for its calm grain and patina over decades.",
     image:
-      "https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=900&q=85",
   },
   {
-    name: "Limewash Plaster",
-    origin: "Hand-troweled mineral",
-    note: "Breathable, chalky surfaces that shift subtly with daylight.",
+    name: "Brushed Brass & Drapery",
+    origin: "Tailored textile & patina",
+    note: "Warm brass fixtures, floor-to-ceiling drapery, and tactile upholstery that anchor the room.",
     image:
-      "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1616137422495-1e9e46e2aa77?auto=format&fit=crop&w=900&q=85",
   },
   {
     name: "Belgian Linen",
     origin: "Unbleached & heavy-weight",
     note: "Organic, tactile drapery and upholstery that soften acoustic space.",
     image:
-      "https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=85",
   },
 ];
 

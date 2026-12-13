@@ -101,9 +101,35 @@ export default function HomePage() {
                       Sunlit Living &amp; Natural Oak
                     </p>
                   </div>
-                  <span className="text-[10px] uppercase tracking-[0.22em] text-[#F5F1E9] border-b border-[#F5F1E9]/70 pb-0.5">
-                    Explore Portfolio
-                  </span>
+                  <Link
+                    href="/projects"
+                    className="group/btn pointer-events-auto inline-flex items-center text-[10px] uppercase tracking-[0.22em] text-[#F5F1E9] border-b border-[#F5F1E9]/70 pb-0.5 hover:border-[#F5F1E9] transition-colors duration-300"
+                  >
+                    <span className="relative inline-flex overflow-hidden leading-none">
+                      <span className="inline-flex">
+                        {"Explore Projects".split("").map((char, i) => (
+                          <span
+                            key={`top-${i}`}
+                            style={{ transitionDelay: `${i * 20}ms` }}
+                            className="inline-block transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/btn:-translate-y-full"
+                          >
+                            {char === " " ? "\u00A0" : char}
+                          </span>
+                        ))}
+                      </span>
+                      <span aria-hidden="true" className="inline-flex absolute inset-0">
+                        {"Explore Projects".split("").map((char, i) => (
+                          <span
+                            key={`bot-${i}`}
+                            style={{ transitionDelay: `${i * 20}ms` }}
+                            className="inline-block translate-y-full transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover/btn:translate-y-0"
+                          >
+                            {char === " " ? "\u00A0" : char}
+                          </span>
+                        ))}
+                      </span>
+                    </span>
+                  </Link>
                 </div>
               </div>
               <div className="mt-4 flex items-center justify-between text-[10px] uppercase tracking-[0.25em] text-[#77736B]">
