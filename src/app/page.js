@@ -6,7 +6,6 @@ import {
   HeroReveal,
   RevealText,
   ImageReveal,
-  ParallaxImage,
   PerspectiveImage3D,
   ScrollProgress,
   HairlineDivider,
@@ -211,12 +210,12 @@ export default function HomePage() {
 
           <div className="lg:col-span-6 lg:col-start-7 space-y-16">
             <Reveal direction="right">
-              <ImageReveal className="aspect-[4/5] bg-[#DED8CD]">
-                <ParallaxImage
+              <ImageReveal className="aspect-[4/5] bg-[#DED8CD] group">
+                <PerspectiveImage3D
                   src={PHILOSOPHY_IMAGE}
                   alt="Calm architectural living space with natural light"
                   className="w-full h-full"
-                  offset={28}
+                  imgClassName="group-hover:scale-[1.04] transition-transform duration-700 ease-out"
                 />
               </ImageReveal>
             </Reveal>

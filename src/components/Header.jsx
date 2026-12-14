@@ -89,7 +89,7 @@ export default function Header() {
         transition={{ duration: 0.35, ease: EDITORIAL_EASE }}
         className={`fixed top-0 inset-x-0 z-50 transition-colors duration-500 ${scrolled
           ? "bg-[#F5F1E9]/95 backdrop-blur-md border-b border-[#B6A28A]/60 py-4"
-          : "bg-[#F5F1E9]/90 backdrop-blur-sm border-b border-[#C9C1B4] py-5"
+          : "bg-[#F5F1E9]/90 backdrop-blur-sm border-b border-[#C9C1B4] py-4"
           }`}
       >
         <div className="max-w-[1400px] mx-auto px-6 md:px-10 lg:px-14 grid grid-cols-2 md:grid-cols-3 items-center">
